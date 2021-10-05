@@ -1,4 +1,4 @@
-# Structure to follow 
+## Overall findings of the complete exploratory testing report
 
 ## Bug Summary  
 
