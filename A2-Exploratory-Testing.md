@@ -15,7 +15,7 @@ Mention any insights you would like to share.
 
 ## Session Notes
 
-### Charter 1:
+## Charter 1:
 Mention the charter here
  
 ### Build: 
