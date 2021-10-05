@@ -1,4 +1,4 @@
-## Overall findings of the complete exploratory testing report
+## Overall Findings Report
 
 ## Bug Summary  
 
