@@ -58,7 +58,7 @@ List of testing ideas
 
 Add references at the end if any.
 
-### Charter 1:
+## Charter 2:
 Mention the charter here
  
 ### Build: 
